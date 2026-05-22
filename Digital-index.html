@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jurea_LLP</title>
+  <link rel="stylesheet" href="static/css/Digital-style.css" />
+  <link rel="stylesheet" href="static/css/mobile.css">
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="top-bar-container">
+      <div>✉ info@domainname.com &nbsp;&nbsp; ☎ +123 465 789</div>
+      <div class="topbar__right">
+        <a class="topbar__social" href="#">
+          <img src="static/HR-images/insta.png" alt="instagram">
+          <span>Instagram</span>
+        </a>
+        <span class="topbar__divider">|</span>
+        <a class="topbar__social" href="#">
+          <img src="static/HR-images/Hr-facebook.png" alt="instagram">
+          <span>Facebook</span>
+        </a>
+        <span class="topbar__divider">|</span>
+        <a class="topbar__social" href="#">
+          <img src="static/HR-images/Dribble.png" alt="instagram">
+          <span>Dribbble</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="static/Digital-images/JUREA.png" alt="Jurea LLP Logo">
+        </a>
+      </div>
+      <nav class="desktop-nav">
+        <a class="active" href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="#">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="Contact-us.html">Contact Us</a>
+      </nav>
+      <button class="cta-btn desktop-cta">Get Started →</button>
+
+      <!-- Mobile Hamburger Menu -->
+      <button class="mobile-menu-btn" type="button" aria-label="Toggle menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <nav class="mobile-nav">
+      <a class="active" href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Services</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact Us</a>
+      <a class="mobile-cta" href="#">Get Started</a>
+    </nav>
+  </header>
+
+  <script>
+    // Mobile menu toggle
+    document.querySelector('.mobile-menu-btn').addEventListener('click', function () {
+      this.classList.toggle('active');
+      document.querySelector('.mobile-nav').classList.toggle('open');
+    });
+  </script>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <!-- <div class="hero-title-bg">BOOST NOW</div> -->
+    <img src="static/Digital-images/Boost-hero.png" class="Boost">
+    <div class="hero-glow"></div>
+
+    <!-- FIXED ICONS -->
+    <img src="static/Digital-images/mike-shape.png" class="hero-icon icon-megaphone">
+    <img src="static/Digital-images/Gradient.png" class="bg-gradient">
+    <img src="static/Digital-images/Rocket-Gradient.png" class="rocket-grad">
+    <!-- <img src="https://via.placeholder.com/28x28?text=→" class="hero-icon icon-arrow"> -->
+    <img src="static/Digital-images/energy-shape.png" class="hero-icon icon-lightning">
+    <img src="static/Digital-images/rocket.png" class="hero-icon icon-rocket">
+
+    <div class="hero-content">
+
+      <div class="hero-left">
+        <small>GO FOR ADVERTISING</small>
+        <h1>Think <span>Digital</span></h1>
+        <p>
+          There are many variations of passages of Lorem Ipsum available,
+          but the majority have suffered alteration in some form.
+        </p>
+      </div>
+
+      <div class="hero-man">
+        <img src="static/Digital-images/mic-image.png">
+      </div>
+
+      <div class="hero-right">
+
+        <!-- VIDEO CIRCLE -->
+        <div class="video-box">
+          <img src="static/Digital-images/text-circle.png" alt="Intro Video" class="video-circle-img">
+          <span class="play-icon">▶</span>
+        </div>
+
+        <!-- DESCRIPTION -->
+        <p class="video-text">
+          There Are Many Variations Of Passages Of Lorem Ipsum Available,
+          But The Majority Have Suffered Alteration In Some Form, By Injected.
+        </p>
+
+        <!-- TRUSTPILOT -->
+        <div class="trustpilot">
+          <span class="tp-star">★</span> Trustpilot
+        </div>
+
+        <!-- REVIEWS -->
+        <div class="reviews">
+          <img src="static/Digital-images/client.png" alt="Clients" class="client-img">
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐<br>
+            <small>450+ reviews</small>
+          </div>
+        </div>
+
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- BOTTOM STRIP -->
+  <div class="solution-strip">
+    <div class="strip-track">
+      <span>✦ THE BEST SOLUTION</span>
+      <span>✦ THE BEST SOLUTION</span>
+      <span>✦ THE BEST SOLUTION</span>
+      <span>✦ THE BEST SOLUTION</span>
+      <span>✦ THE BEST SOLUTION</span>
+      <span>✦ THE BEST SOLUTION</span>
+    </div>
+  </div>
+
+  <section class="services-section">
+
+    <!-- Decorative static/Digital-images -->
+    <img src="static/Digital-images/Hand-mic.png" class="decor mic" alt="">
+    <img src="static/Digital-images/thunder.png" class="decor thunder" alt="">
+
+    <div class="services-container">
+
+      <!-- HEADER ROW -->
+      <div class="services-header">
+        <div class="services-left">
+          <span class="badge">OUR SERVICES</span>
+          <h2>
+            Use SEO To Drive Growth<br>
+            At Your Business
+          </h2>
+        </div>
+
+        <div class="services-right">
+          <span class="v-line"></span>
+          <p>
+            Pellentesque ut vehicula sapien<br>
+            dictumst. Maecenas ante.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARDS -->
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="icon-box orange">
+            <img src="static/Digital-images/Digital-marketing.png" alt="">
+          </div>
+          <h4>Digital Marketing</h4>
+          <p>Lorem dolor amet consectetur read adipiscing any more elit.</p>
+          <a href="#">READ MORE →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box purple">
+            <img src="static/Digital-images/Social-analysis.png" alt="">
+          </div>
+          <h4>SEO Analytics</h4>
+          <p>Lorem dolor amet consectetur read adipiscing any more elit.</p>
+          <a href="#">READ MORE →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box red">
+            <img src="static/Digital-images/social-marketing.png" alt="">
+          </div>
+          <h4>Social Marketing</h4>
+          <p>Lorem dolor amet consectetur read adipiscing any more elit.</p>
+          <a href="#">READ MORE →</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="about-container">
+
+      <!-- LEFT -->
+      <div class="about-left">
+        <img src="static/Digital-images/worker.png" class="about-person" alt="Person">
+
+        <!-- floating static/Digital-images (replace with your assets) -->
+        <img src="static/Digital-images/emoji.png" class="float-icon smile">
+        <img src="static/Digital-images/Bow-arrow.png" class="float-icon chart">
+        <img src="static/Digital-images/fivestar.png" class="float-icon rating">
+        <img src="static/Digital-images/grap.png" class="float-icon graph" alt="Graph">
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="about-right">
+        <span class="pill">ABOUT COMPANY</span>
+
+        <h2>
+          Skills To Improve Your<br>
+          Company Brand
+        </h2>
+
+        <p class="about-text">
+          It is a long established fact that a reader will be distracted the readable
+          content of a page when looking at layout the point established fact that
+        </p>
+
+        <div class="skills">
+          <div class="skill">
+            <div class="circle">65%</div>
+            <span>Paid Search<br>Marketing</span>
+          </div>
+
+          <div class="skill">
+            <div class="circle">95%</div>
+            <span>Search Engine<br>Optimization</span>
+          </div>
+        </div>
+
+        <div class="about-actions">
+          <button class="btn-primary">EXPLORE MORE</button>
+          <button class="btn-icon">↗</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="projects-section">
+
+    <div class="container">
+      <!-- LEFT BACKGROUND GRADIENT -->
+      <img src="static/Digital-images/overlay-shape.png" class="bg-shade" alt="background shade">
+
+      <!-- MIC MAN IMAGE -->
+      <img src="static/Digital-images/Mic-person.png" alt="Mic Man" class="mic-man">
+      <!-- HEADER -->
+      <div class="projects-header">
+        <div class="left">
+          <span class="pill">OUR PROJECTS</span>
+          <h2>
+            Use SEO To Drive Growth<br />
+            At Your Business
+          </h2>
+        </div>
+
+        <div class="right">
+          <button class="explore-btn">
+            EXPLORE MORE <span>↗</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="projects-grid">
+
+        <!-- BIG IMAGE CARD -->
+        <div class="card big-card">
+          <img src="static/Digital-images/CEO_image.png" alt="project" />
+
+          <div class="tags">
+            <span>Real-time Analytics ↗</span>
+            <span>Social ↗</span>
+            <span>Agile Advance ↗</span>
+            <span>Advance ↗</span>
+          </div>
+
+          <div class="card-footer">
+            <h4>Rising Stars Obscure</h4>
+            <span class="number">01</span>
+          </div>
+        </div>
+
+        <!-- MIDDLE CARD -->
+        <div class="card middle-card">
+
+
+          <span class="number top">02</span>
+          <h3>Digital Marketing</h3>
+          <p>
+            Reprehenderit irit in volupt at velit esse cillum
+            dolore eu fugiat nulla pariatur.
+          </p>
+          <a href="#">Read More →</a>
+        </div>
+
+        <!-- RIGHT STACK -->
+        <div class="stack">
+
+          <div class="stack-card">
+            <span class="vertical-text">Instantly Analyze</span>
+            <span class="number">03</span>
+          </div>
+
+          <div class="stack-card">
+            <span class="vertical-text">Web & Mobile</span>
+            <span class="number">04</span>
+          </div>
+
+          <div class="stack-card">
+            <span class="vertical-text">Email Marketing</span>
+            <span class="number">05</span>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="organic-section">
+    <!-- Background circles -->
+    <img src="static/Digital-images/group-circle.png" class="bg-rings" alt="">
+    <img src="static/Digital-images/single-circle.png" class="bg-ring-small" alt="">
+
+    <div class="organic-container">
+      <!-- LEFT CONTENT -->
+      <div class="organic-left">
+        <span class="pill">SUCCESS STORIES</span>
+
+        <h2>
+          Organic Audience<br />
+          Driven On Your<br />
+          Websites
+        </h2>
+
+        <div class="trustpilot">
+          <span class="tp-icon">★</span>
+          <span class="tp-text">Trustpilot</span>
+        </div>
+
+        <div class="reviews">
+          <img src="static/Digital-images/rev-success.png" alt="reviews">
+          <!-- <span>450+ reviews</span> -->
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="organic-right">
+        <!-- Image card -->
+        <div class="rocket-card">
+          <img src="static/Digital-images/rocket-success.png" alt="Rocket">
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-card">
+          <div class="stat-box">
+            <h3>408+</h3>
+            <p class="title">Total Project</p>
+            <span>Lorem dolor amet consectetur adipiscing any more elit.</span>
+          </div>
+
+          <div class="stat-box">
+            <h3>24M+</h3>
+            <p class="title">Investment</p>
+            <span>Lorem dolor amet consectetur adipiscing any more elit.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="features-only">
+    <div class="features-wrapper">
+
+      <!-- LEFT IMAGE AREA -->
+      <div class="features-image">
+
+
+
+        <!-- Main person image -->
+        <img src="static/Digital-images/person-latop.png" class="person" alt="Person holding laptop">
+
+
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="features-content">
+        <span class="badge">OUR FEATURES</span>
+
+        <h2>
+          Let’s Make Something<br>
+          Awesome Together
+        </h2>
+
+        <p class="desc">
+          Every pleasure is to be welcomed and every pain avoided.
+          certain circumstances and owing to the claims welcomed
+          and every pain avoided certain circumstances
+        </p>
+
+        <ul class="feature-list">
+          <li>30–day money back guarantee</li>
+          <li>Unlimited Application</li>
+          <li>Web site Marketing Solutions</li>
+          <li>24/7 system Monitoring</li>
+        </ul>
+
+        <button class="cta">
+          EXPLORE MORE <span>↗</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="testimonials-only">
+    <div class="t-container">
+
+      <!-- Top row -->
+      <div class="t-top">
+        <div class="t-title">
+          <span class="t-pill">TESTIMONIALS</span>
+          <h2>What Our Awesome<br>Customers Say</h2>
+        </div>
+
+        <div class="t-note">
+          <span class="t-line"></span>
+          <p>
+            The a long established fact that a reader will be distracted
+            the readable content of page when looking at layout the
+            point of using lorem Ipsum
+          </p>
+        </div>
+      </div>
+
+      <!-- Middle row: left rating + arrows, right cards -->
+      <div class="t-body">
+
+        <!-- Left small column -->
+        <div class="t-left">
+          <div class="t-rating">
+            <img src="static/Digital-images/laptop-review-person.png" alt="rating">
+          </div>
+
+          <div class="t-arrows">
+            <button class="t-arrow">←</button>
+            <button class="t-arrow active">→</button>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="t-cards">
+
+          <!-- Card 1 -->
+          <article class="t-card">
+            <div class="t-triangle"></div>
+
+            <img src="static/Digital-images/henry.png" class="t-avatar" alt="Courtney Henry">
+
+            <div class="t-card-content">
+              <div class="t-stars">★★★★★</div>
+              <h4>Courtney Henry</h4>
+              <small>Nursing Assistant</small>
+
+              <p>
+                Consectetur adipiscing elit. Integer nunc viverra
+                laoreet est the is porta pretium metus aliquam
+                eget maecenas porta is nunc viverra Aenean
+              </p>
+            </div>
+
+            <div class="t-quote">❝</div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="t-card">
+            <div class="t-triangle"></div>
+
+            <img src="static/Digital-images/ester.png" class="t-avatar" alt="Esther Howard">
+
+            <div class="t-card-content">
+              <div class="t-stars">★★★★★</div>
+              <h4>Esther Howard</h4>
+              <small>Nursing Assistant</small>
+
+              <p>
+                Consectetur adipiscing elit. Integer nunc viverra
+                laoreet est the is porta pretium metus aliquam
+                eget maecenas porta is nunc viverra Aenean
+              </p>
+            </div>
+
+            <div class="t-quote">❝</div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="contact-section">
+    <div class="contact-shell">
+
+      <!-- Top heading row -->
+      <div class="contact-head">
+        <div class="contact-head-left">
+          <span class="c-pill">CONTACT US</span>
+          <h2>How Can We Help You Today?</h2>
+        </div>
+
+        <div class="contact-head-right">
+          <span class="c-line"></span>
+          <p>
+            The a long established fact that a reader will be distracted
+            the readable content of page when looking at layout the point.
+          </p>
+        </div>
+      </div>
+
+      <!-- White panel -->
+      <div class="contact-panel">
+
+        <!-- Form -->
+        <form class="c-form">
+          <h3>Contact Us</h3>
+
+          <div class="c-grid">
+            <div class="c-field">
+              <input type="text" placeholder="Full Name" />
+            </div>
+
+            <div class="c-field">
+              <input type="email" placeholder="Email Address" />
+            </div>
+
+            <div class="c-field">
+              <input type="text" placeholder="Phone Number" />
+            </div>
+
+            <div class="c-field">
+              <select>
+                <option value="" selected disabled>Subject</option>
+                <option>General</option>
+                <option>Support</option>
+                <option>Sales</option>
+              </select>
+            </div>
+
+            <div class="c-field c-full">
+              <textarea placeholder="Messages"></textarea>
+            </div>
+          </div>
+
+          <label class="c-check">
+            <input type="checkbox" />
+            <span>Collaboratively formulate principle capital. Progressively evolve user</span>
+          </label>
+
+          <button class="c-submit" type="submit">
+            Submit Now <span>→</span>
+          </button>
+        </form>
+
+        <!-- Map -->
+        <div class="c-map">
+          <!-- Test image (replace later) -->
+          <img src="static/Digital-images/map.png" alt="Map" class="map-img" />
+
+          <!-- Overlay contact card -->
+          <div class="c-map-card">
+            <h4>Get In Touch</h4>
+
+            <div class="c-info">
+              <div class="c-ico">
+                <!-- location icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11Z" />
+                  <circle cx="12" cy="11" r="2.5" />
+                </svg>
+              </div>
+              <div>
+                <strong>Gregory Cartwright, 4059</strong>
+                <p>Carling Avenue, Ugglebarnby</p>
+              </div>
+            </div>
+
+            <div class="c-info">
+              <div class="c-ico">
+                <!-- phone icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.5a16 16 0 0 0 6.4 6.4l1.1-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z" />
+                </svg>
+              </div>
+              <div>
+                <strong>+6108-666-0112</strong>
+                <p>Mon - Fri 9:00 - 6:00</p>
+              </div>
+            </div>
+
+            <div class="c-info">
+              <div class="c-ico">
+                <!-- mail icon -->
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16v16H4z" />
+                  <path d="m4 6 8 7 8-7" />
+                </svg>
+              </div>
+              <div>
+                <strong>info@example.com</strong>
+                <p>Support Email</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="blog-news">
+
+    <!-- heading -->
+    <div class="blog-head">
+      <span class="blog-pill">BLOG & NEWS</span>
+      <h2>Use SEO To Drive Growth<br>At Your Business</h2>
+    </div>
+
+    <!-- blog cards -->
+    <div class="blog-grid">
+
+      <!-- card -->
+      <article class="blog-card">
+        <img src="static/Digital-images/increase-graph.png" class="blog-img" alt="">
+        <div class="blog-body">
+          <div class="blog-meta">
+            <span>💬 Comments (2)</span>
+            <span>📅 November 25, 2024</span>
+          </div>
+          <h3>Now Is The Perfect Moment To Launch Your Dream Business</h3>
+          <div class="blog-footer">
+            <a href="#">Read More →</a>
+            <img src="static/Digital-images/Little-person.png" class="author" alt="">
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="static/Digital-images/Group-discussion.png" class="blog-img" alt="">
+        <div class="blog-body">
+          <div class="blog-meta">
+            <span>💬 Comment (0)</span>
+            <span>📅 November 25, 2024</span>
+          </div>
+          <h3>Importers Achieve Savings Through The First Sale Rule!</h3>
+          <div class="blog-footer">
+            <a href="#">Read More →</a>
+            <img src="static/Digital-images/Little-person.png" class="author" alt="">
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="static/Digital-images/Laptop-pink.png" class="blog-img" alt="">
+        <div class="blog-body">
+          <div class="blog-meta">
+            <span>💬 Comment (0)</span>
+            <span>📅 November 25, 2024</span>
+          </div>
+          <h3>Focus Logistics Secure New Landmark Contracts</h3>
+          <div class="blog-footer">
+            <a href="#">Read More →</a>
+            <img src="static/Digital-images/Little-person.png" class="author" alt="">
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="static/Digital-images/Mask Group.png" class="blog-img" alt="">
+        <div class="blog-body">
+          <div class="blog-meta">
+            <span>💬 Comment (0)</span>
+            <span>📅 November 25, 2024</span>
+          </div>
+          <h3>Is Now The Right Time To Invest In An Enterprise</h3>
+          <div class="blog-footer">
+            <a href="#">Read More →</a>
+            <img src="static/Digital-images/Little-person.png" class="author" alt="">
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- CTA BAR -->
+    <div class="blog-cta">
+      <img src="static/Digital-images/seo-person.png" class="cta-person" alt="">
+      <h3>Stay Connected With<br>Cutting Edge IT</h3>
+      <button class="cta-btn">
+        TALK TO A SPECIALIST <span>↗</span>
+      </button>
+      <img src="static/Digital-images/seo-rocket.png" class="cta-rocket" alt="">
+
+      <img src="static/Digital-images/seo-thunder.png" class="cta-thunder" alt="">
+    </div>
+
+  </section>
+  <footer class="site-footer">
+    <!-- Decorative shapes -->
+    <img class="f-shape f-shape--t1" src="static/Digital-images/triangle1.png" alt="">
+    <img class="f-shape f-shape--t2" src="static/Digital-images/triangle2.png" alt="">
+    <img class="f-shape f-shape--t3" src="static/Digital-images/triangle1.png" alt="">
+    <img class="f-shape f-shape--t4" src="static/Digital-images/triangle2.png" alt="">
+
+    <div class="footer-wrap">
+
+      <!-- Top row: logo box + socials -->
+      <div class="footer-top">
+        <div class="footer-logoBox">
+          <img src="static/Digital-images/footer-logo.png" alt="Jurea LLP">
+        </div>
+
+        <div class="footer-social">
+          <span class="footer-social__label">Follow our socials</span>
+          <a class="footer-social__icon" href="#" aria-label="Facebook">
+            <img src="static/Digital-images/facebook.png" alt="">
+          </a>
+          <a class="footer-social__icon" href="#" aria-label="Website">
+            <img src="static/Digital-images/web.png" alt="">
+          </a>
+          <a class="footer-social__icon" href="#" aria-label="Instagram">
+            <img src="static/Digital-images/insta.png" alt="">
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <!-- Columns -->
+      <div class="footer-grid">
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us – One</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-col">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-list">
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Condition</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-list">
+            <li><a href="#">Talent Acquisition</a></li>
+            <li><a href="#">Workforce Planning</a></li>
+            <li><a href="#">Employee training</a></li>
+            <li><a href="#">HR compliance</a></li>
+          </ul>
+        </div>
+
+        <!-- Get in Touch -->
+        <div class="footer-col">
+          <h4 class="footer-title">Get In Touch</h4>
+
+          <div class="footer-contact">
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/Digital-images/footer-phone.png" alt="">
+              </span>
+              <span class="footer-contact__text">+91 123 465 789</span>
+            </div>
+
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/Digital-images/footer-mail.png" alt="">
+              </span>
+              <span class="footer-contact__text">info@domainname.com</span>
+            </div>
+
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/Digital-images/footer-map.png" alt="">
+              </span>
+              <span class="footer-contact__text">
+                4140 Parker Rd. Allentown, New Mexico 31134
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subscribe -->
+        <div class="footer-col footer-col--subscribe">
+          <h4 class="footer-title">Subscribe</h4>
+          <p class="footer-subtext">
+            Stay updated with the latest HR trends<br>
+            expert tips insights your inbox.
+          </p>
+
+          <form class="footer-form" action="#" method="post">
+            <input class="footer-input" type="email" placeholder="Your email" required>
+            <button class="footer-btn" type="submit" aria-label="Submit email">
+              <img src="static/Digital-images/footer-arrow.png" alt="">
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-divider footer-divider--bottom"></div>
+
+      <div class="footer-copy">
+        Copyright © 2025 All Rights Reserved.
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

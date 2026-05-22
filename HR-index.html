@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jurea LLP - Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="static/css/HR-style.css" />
+  <link rel="stylesheet" href="static/css/mobile.css">
+</head>
+
+<body>
+
+  <!-- TOP INFO BAR -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <a class="topbar__item" href="mailto:info@domainname.com">
+          <img src="static/HR-images/Mail.png" alt="mail">
+          <span>info@domainname.com</span>
+        </a>
+        <a class="topbar__item" href="tel:+123456789">
+          <img src="static/HR-images/call.png" alt="phone">
+          <span>+123 465 789</span>
+        </a>
+      </div>
+
+      <div class="topbar__right">
+        <a class="topbar__social" href="#">
+          <img src="static/HR-images/insta.png" alt="instagram">
+          <span>Instagram</span>
+        </a>
+        <span class="topbar__divider">|</span>
+        <a class="topbar__social" href="#">
+          <img src="static/HR-images/Hr-facebook.png" alt="instagram">
+          <span>Facebook</span>
+        </a>
+        <span class="topbar__divider">|</span>
+        <a class="topbar__social" href="#">
+          <img src="static/HR-images/Dribble.png" alt="instagram">
+          <span>Dribbble</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO WRAP (NAV + HERO) -->
+  <header class="hero">
+    <div class="hero__bg"></div>
+
+    <!-- Decorative vectors -->
+    <img class="vec vec--tri1" src="static/HR-images/vec-triangle.png" alt="">
+    <img class="vec vec--tri2" src="static/HR-images/vec-tri.png" alt="">
+    <img class="vec vec--shape" src="static/HR-images/vec-shape.png" alt="">
+
+    <div class="container">
+
+      <!-- NAVBAR -->
+      <nav class="nav">
+        <div class="nav__brand">
+          <a href="index.html">
+            <img src="static/HR-images/Jurealogo.png" alt="Jurea LLP Logo">
+          </a>
+        </div>
+
+        <div class="nav__links nav-links" id="navLinks">
+          <a class="nav__link active" href="index.html">Home</a>
+          <a class="nav__link" href="about-us.html">About Us</a>
+          <a class="nav__link" href="#">Services</a>
+          <a class="nav__link" href="blog.html">Blog</a>
+          <a class="nav__link" href="Contact-us.html">Contact Us</a>
+
+          <a class="nav__cta" href="#">
+            <span>Get Started</span>
+            <span class="nav__ctaIcon">→</span>
+          </a>
+        </div>
+
+        <!-- Hamburger (visible on mobile) -->
+        <button class="hamburger hamburger--white js-menu-btn" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <!-- Mobile Navigation Menu -->
+      <nav class="mobile-nav">
+        <div class="mobile-nav__head">
+          <button class="mobile-nav__close js-menu-close" aria-label="Close menu">&times;</button>
+        </div>
+        <a class="active" href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="#">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="Contact-us.html">Contact Us</a>
+        <a class="mobile-nav__cta" href="#">Get Started</a>
+      </nav>
+
+      <!-- HERO CONTENT -->
+      <div class="hero__content">
+        <p class="hero__kicker"><span class="dot"></span> WELCOME TO HIRABLE</p>
+
+        <h1 class="hero__title">
+          Find your job<br />
+          better and faster <span>HR solutions</span>
+        </h1>
+
+        <form class="searchbar">
+          <div class="searchbar__field">
+            <span class="searchbar__icon">👤</span>
+            <input type="text" placeholder="Job title" />
+          </div>
+
+          <div class="searchbar__field">
+            <span class="searchbar__icon">📍</span>
+            <input type="text" placeholder="Location" />
+          </div>
+
+          <button class="searchbar__btn" type="submit">Search</button>
+        </form>
+
+        <div class="hero__ctaRow">
+          <a class="hero__btn" href="#">
+            <span>Get Started Today</span>
+            <span class="hero__btnIcon">→</span>
+          </a>
+
+          <!-- simple curved arrow (CSS) -->
+          <div class="hero__arrow" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero__people">
+          <img class="hero__glow" src="static/HR-images/Hr-background.png" alt="">
+          <img class="hero__img" src="static/HR-images/Hr-image.png" alt="team">
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- BRAND STRIP (STATIC) -->
+  <section class="brand-strip">
+    <div class="container">
+      <div class="brand-strip__inner">
+        <img src="static/HR-images/trello.png" alt="Trello">
+        <img src="static/HR-images/slack.png" alt="Slack">
+        <img src="static/HR-images/asana.png" alt="Asana">
+        <img src="static/HR-images/upwork.png" alt="Upwork">
+        <img src="static/HR-images/fiverr.png" alt="Fiverr">
+
+        <img src="static/HR-images/trello.png" alt="Trello">
+        <img src="static/HR-images/slack.png" alt="Slack">
+        <img src="static/HR-images/asana.png" alt="Asana">
+        <img src="static/HR-images/upwork.png" alt="Upwork">
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="container about__grid">
+
+      <!-- LEFT COLLAGE -->
+      <div class="about__left">
+        <div class="about__logoCircle">
+          <img src="static/HR-images/Jurealogo.png" alt="logo">
+        </div>
+
+        <div class="about__card about__card--small">
+          <img src="static/HR-images/Img_mask-group.png" alt="meeting">
+        </div>
+
+        <div class="about__card about__card--big">
+          <img src="static/HR-images/main-banner-lady.png" alt="about main">
+        </div>
+
+        <div class="about__card about__card--wide">
+          <img src="static/HR-images/group-dis.png" alt="team">
+        </div>
+
+        <div class="about__exp">
+          <div class="about__expNum">25</div>
+          <div class="about__expText">
+            <div>Years of</div>
+            <div>Experience</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="about__right">
+        <p class="about__tag"><span class="dot"></span> ABOUT US</p>
+
+        <h2 class="about__title">
+          Empowering career enriching<br>
+          <span>lives together</span>
+        </h2>
+
+        <p class="about__desc">
+          We connect talent with opportunity, fostering growth, success, and a brighter &amp; future
+          for individuals and businesses alike.
+        </p>
+
+        <div class="about__points">
+          <div class="about__point">
+            <div class="about__iconWrap">
+              <img src="static/HR-images/connecting.png" alt="">
+            </div>
+            <div>
+              <h4>Connecting talent with opportunity</h4>
+              <p>We bridge the gap between skilled professionals thriving ensuring the right.</p>
+            </div>
+          </div>
+
+          <div class="about__point">
+            <div class="about__iconWrap">
+              <img src="static/HR-images/your-partner.png" alt="">
+            </div>
+            <div>
+              <h4>Your partner in workforce success</h4>
+              <p>We bridge the gap between skilled professionals thriving ensuring the right.</p>
+            </div>
+          </div>
+        </div>
+
+        <a class="about__btn" href="#">
+          <span>More About Us</span>
+          <span class="about__btnIcon">
+            <img src="static/HR-images/partner-arrow.png" alt="arrow">
+          </span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <!-- Decorative -->
+    <img class="s-vec s-vec--triFill" src="static/HR-images/triangle-green.png" alt="">
+    <img class="s-vec s-vec--triBorder" src="static/HR-images/triangle-border.png" alt="">
+    <img class="s-x" src="static/HR-images/zigzag-vec.png" alt="">
+    <!-- <div class="s-x" aria-hidden="true"></div> -->
+
+
+    <div class="container">
+      <div class="services__top">
+        <div>
+          <p class="services__tag"><span class="dot"></span> SERVICE</p>
+          <h2 class="services__title">
+            Strategic HR solutions for<br>
+            <span>lasting success</span>
+          </h2>
+        </div>
+
+        <a class="services__btn" href="#">
+          <span>View All Services</span>
+          <span class="services__btnIcon">→</span>
+        </a>
+      </div>
+
+      <div class="services__grid">
+        <!-- Card 1 (Active) -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <img src="static/HR-images/Talent-Acquestion.png" alt="">
+          </div>
+          <h3>Talent Acquisition</h3>
+          <p>We identify, attract &amp; recruit top talent to help businesses build.</p>
+          <a class="service-card__link" href="#">
+            Read More <span>→</span>
+          </a>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <img src="static/HR-images/workforce-planning.png" alt="">
+          </div>
+          <h3>Workforce Planning</h3>
+          <p>We identify, attract &amp; recruit top talent to help businesses build.</p>
+          <a class="service-card__link" href="#">
+            Read More <span>→</span>
+          </a>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <img src="static/HR-images/Employee-traning.png" alt="">
+          </div>
+          <h3>Employee Training</h3>
+          <p>We identify, attract &amp; recruit top talent to help businesses build.</p>
+          <a class="service-card__link" href="#">
+            Read More <span>→</span>
+          </a>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <img src="static/HR-images/HR-service.png" alt="">
+          </div>
+          <h3>HR Compliance</h3>
+          <p>We identify, attract &amp; recruit top talent to help businesses build.</p>
+          <a class="service-card__link" href="#">
+            Read More <span>→</span>
+          </a>
+        </article>
+      </div>
+
+      <div class="services__bottom">
+        <span class="services__free">Free</span>
+        <span class="services__text">Let’s build success together –</span>
+        <a class="services__touch" href="#">Get In Touch Today!</a>
+      </div>
+    </div>
+  </section>
+  <section class="choose" id="choose">
+    <div class="container choose__grid">
+
+      <!-- LEFT -->
+      <div class="choose__left">
+        <p class="choose__tag"><span class="dot"></span> WHY CHOOSE US</p>
+
+        <h2 class="choose__title">
+          Your trusted partner in HR<br>
+          <span>excellence</span>
+        </h2>
+
+        <p class="choose__desc">
+          We deliver expert HR solutions, connecting talent with opportunity and ensuring
+          business success with personalized support.
+        </p>
+
+        <div class="choose__list">
+          <div class="choose__item">
+            <img src="static/HR-images/tick.png" alt="">
+            <span>Proven Expertise in HR Solutions</span>
+          </div>
+
+          <div class="choose__item">
+            <img src="static/HR-images/tick.png" alt="">
+            <span>Access to Top Talent Pool</span>
+          </div>
+
+          <div class="choose__item">
+            <img src="static/HR-images/tick.png" alt="">
+            <span>Innovative Workforce Solutions</span>
+          </div>
+
+          <div class="choose__item">
+            <img src="static/HR-images/tick.png" alt="">
+            <span>Dedicated Support &amp; Consultation</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT (image + play) -->
+      <div class="choose__right">
+        <div class="choose__media">
+          <img src="static/HR-images/trusted-banner.png" alt="Why choose us">
+          <button class="choose__play" type="button" aria-label="Play video">
+            <span class="choose__triangle"></span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="transform" id="whatwedo">
+    <div class="transform__wrap">
+
+      <!-- LEFT IMAGE -->
+      <div class="transform__left">
+        <img src="static/HR-images/transform-group.png" alt="Team discussion">
+      </div>
+
+      <!-- RIGHT PANEL -->
+      <div class="transform__right">
+        <div class="transform__content">
+          <p class="transform__tag"><span class="dot"></span> WHAT WE DO</p>
+
+          <h2 class="transform__title">
+            Transforming workforces with<br>
+            tailored <span>HR solutions</span>
+          </h2>
+
+          <p class="transform__desc">
+            We provide customized HR services that enhance talent management, drive performance, and foster a
+            positive workplace culture for sustained business success.
+          </p>
+
+          <div class="transform__features">
+            <div class="t-feature">
+              <div class="t-feature__icon">
+                <img src="static/HR-images/Executive.png" alt="">
+              </div>
+              <div>
+                <h4>Executive Search for Top Leadership Talent</h4>
+              </div>
+            </div>
+
+            <div class="t-feature">
+              <div class="t-feature__icon">
+                <img src="static/HR-images/DB-Emp.png" alt="">
+              </div>
+              <div>
+                <h4>Employee Engagement &amp; Retention</h4>
+              </div>
+            </div>
+          </div>
+
+          <div class="transform__bullets">
+            <div class="t-bullet">
+              <img src="static/HR-images/green-tick.png" alt="">
+              <span>Tailored Talent Acquisition for Business Success</span>
+            </div>
+            <div class="t-bullet">
+              <img src="static/HR-images/green-tick.png" alt="">
+              <span>Ensuring Compliance and Risk Management Excellence</span>
+            </div>
+            <div class="t-bullet">
+              <img src="static/HR-images/green-tick.png" alt="">
+              <span>Accurate Payroll and Benefits Administration Services</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BIG CIRCLE ARROW -->
+        <a class="transform__cta" href="#" aria-label="Next">
+          <img src="static/HR-images/circle-tick.png" alt="">
+        </a>
+      </div>
+
+    </div>
+  </section>
+  <section class="exp" id="experience">
+    <div class="container">
+
+      <div class="exp__top">
+        <div>
+          <p class="exp__tag"><span class="dot"></span> EMPLOYEE EXPERIENCE</p>
+          <h2 class="exp__title">
+            Employee-centered solutions<br>
+            for <span>lasting success</span>
+          </h2>
+        </div>
+
+        <a class="exp__btn" href="#">
+          <span>Contact Us</span>
+          <span class="exp__btnIcon">
+            <img src="static/HR-images/contactus-arrow.png" alt="">
+          </span>
+        </a>
+      </div>
+
+      <div class="exp__grid">
+        <article class="exp-card">
+          <div class="exp-card__head">
+            <span class="exp-card__icon">
+              <img src="static/HR-images/Executive.png" alt="">
+            </span>
+            <h3>Seamless Onboarding</h3>
+          </div>
+          <div class="exp-card__line"></div>
+          <div class="exp-card__num">75%</div>
+          <p class="exp-card__desc">New hires feel valued and confident as they begin their journey.</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__head">
+            <span class="exp-card__icon">
+              <img src="static/HR-images/employee.png" alt="">
+            </span>
+            <h3>Employee Engagement</h3>
+          </div>
+          <div class="exp-card__line"></div>
+          <div class="exp-card__num">90%</div>
+          <p class="exp-card__desc">Boost motivation and productivity by fostering a culture of recognition.</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__head">
+            <span class="exp-card__icon">
+              <img src="static/HR-images/DB-Emp.png" alt="">
+            </span>
+            <h3>Growth &amp; Development</h3>
+          </div>
+          <div class="exp-card__line"></div>
+          <div class="exp-card__num">80%</div>
+          <p class="exp-card__desc">Support employees in reaching their full potential with training.</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__head">
+            <span class="exp-card__icon">
+              <img src="static/HR-images/workspace.png" alt="">
+            </span>
+            <h3>Workplace Satisfaction</h3>
+          </div>
+          <div class="exp-card__line"></div>
+          <div class="exp-card__num">85%</div>
+          <p class="exp-card__desc">Create a positive work environment that prioritiy employee well-being.</p>
+        </article>
+      </div>
+
+      <!-- Bottom symbols -->
+      <img class="exp__symbol exp__symbol--1" src="static/HR-images/contac-symbol.png" alt="">
+      <img class="exp__symbol exp__symbol--2" src="static/HR-images/contac-symbol.png" alt="">
+      <img class="exp__symbol exp__symbol--3" src="static/HR-images/contac-symbol.png" alt="">
+    </div>
+  </section>
+  <section class="benefits" id="benefits">
+    <div class="container benefits__grid">
+
+      <!-- LEFT CONTENT -->
+      <div class="benefits__left">
+        <p class="benefits__tag"><span class="dot"></span> OUR BENEFITS</p>
+
+        <h2 class="benefits__title">
+          Empowering success with<br>
+          tailored <span>HR benefits</span>
+        </h2>
+
+        <p class="benefits__desc">
+          We provide customized HR benefits that enhance employee satisfaction performance
+          and support organizational growth through comprehensive solutions.
+        </p>
+
+        <div class="benefits__cards">
+          <div class="b-card">
+            <h4>Paid Time Off</h4>
+            <p>We streamline payroll processing, ensuring timely, accurate.</p>
+          </div>
+
+          <div class="b-card">
+            <h4>Performance Rewards</h4>
+            <p>We streamline payroll processing, ensuring timely, accurate.</p>
+          </div>
+        </div>
+
+        <div class="benefits__list">
+          <div class="b-item"><span class="b-dot">✓</span> Health &amp; Wellness Programs</div>
+          <div class="b-item"><span class="b-dot">✓</span> Work-Life Balance Support</div>
+          <div class="b-item"><span class="b-dot">✓</span> Competitive Compensation</div>
+          <div class="b-item"><span class="b-dot">✓</span> Employee Assistance Program</div>
+        </div>
+      </div>
+
+      <!-- RIGHT static/HR-images -->
+      <div class="benefits__right">
+        <!-- Top image -->
+        <div class="benefits__topImg">
+          <img src="static/HR-images/HR-Empowering.png" alt="HR Empowering">
+        </div>
+
+
+      </div>
+
+    </div>
+  </section>
+  <section class="service-ribbon">
+    <div class="service-ribbon__track">
+      <!-- first set -->
+      <img src="static/HR-images/consultinghr.png" alt="HR Consulting">
+      <img src="static/HR-images/payroll.png" alt="Payroll & Compliance">
+      <img src="static/HR-images/traning.png" alt="Training & Development">
+      <img src="static/HR-images/outplace.png" alt="Outplacement & Employee Relations">
+
+      <!-- duplicate set (for seamless loop) -->
+      <img src="static/HR-images/consultinghr.png" alt="HR Consulting">
+      <img src="static/HR-images/payroll.png" alt="Payroll & Compliance">
+      <img src="static/HR-images/traning.png" alt="Training & Development">
+      <img src="static/HR-images/outplace.png" alt="Outplacement & Employee Relations">
+    </div>
+  </section>
+  <footer class="site-footer">
+    <!-- Decorative shapes -->
+    <img class="f-shape f-shape--t1" src="static/HR-images/triangle1.png" alt="">
+    <img class="f-shape f-shape--t2" src="static/HR-images/triangle2.png" alt="">
+    <img class="f-shape f-shape--t3" src="static/HR-images/triangle1.png" alt="">
+    <img class="f-shape f-shape--t4" src="static/HR-images/triangle2.png" alt="">
+
+    <div class="footer-wrap">
+
+      <!-- Top row: logo box + socials -->
+      <div class="footer-top">
+        <div class="footer-logoBox">
+          <img src="static/HR-images/footer-logo.png" alt="Jurea LLP">
+        </div>
+
+        <div class="footer-social">
+          <span class="footer-social__label">Follow our socials</span>
+          <a class="footer-social__icon" href="#" aria-label="Facebook">
+            <img src="static/HR-images/footer-facebook.png" alt="">
+          </a>
+          <a class="footer-social__icon" href="#" aria-label="Website">
+            <img src="static/HR-images/web.png" alt="">
+          </a>
+          <a class="footer-social__icon" href="#" aria-label="Instagram">
+            <img src="static/HR-images/insta.png" alt="">
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <!-- Columns -->
+      <div class="footer-grid">
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us – One</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-col">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-list">
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Condition</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-list">
+            <li><a href="#">Talent Acquisition</a></li>
+            <li><a href="#">Workforce Planning</a></li>
+            <li><a href="#">Employee training</a></li>
+            <li><a href="#">HR compliance</a></li>
+          </ul>
+        </div>
+
+        <!-- Get in Touch -->
+        <div class="footer-col">
+          <h4 class="footer-title">Get In Touch</h4>
+
+          <div class="footer-contact">
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/HR-images/footer-phone.png" alt="">
+              </span>
+              <span class="footer-contact__text">+91 123 465 789</span>
+            </div>
+
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/HR-images/footer-mail.png" alt="">
+              </span>
+              <span class="footer-contact__text">info@domainname.com</span>
+            </div>
+
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/HR-images/footer-map.png" alt="">
+              </span>
+              <span class="footer-contact__text">
+                4140 Parker Rd. Allentown, New Mexico 31134
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subscribe -->
+        <div class="footer-col footer-col--subscribe">
+          <h4 class="footer-title">Subscribe</h4>
+          <p class="footer-subtext">
+            Stay updated with the latest HR trends<br>
+            expert tips insights your inbox.
+          </p>
+
+          <form class="footer-form" action="#" method="post">
+            <input class="footer-input" type="email" placeholder="Your email" required>
+            <button class="footer-btn" type="submit" aria-label="Submit email">
+              <img src="static/HR-images/footer-arrow.png" alt="">
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-divider footer-divider--bottom"></div>
+
+      <div class="footer-copy">
+        Copyright © 2025 All Rights Reserved.
+      </div>
+
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script>
+    var menuBtn = document.querySelector('.js-menu-btn');
+    var mobileNav = document.querySelector('.mobile-nav');
+    var closeBtn = document.querySelector('.js-menu-close');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', function () {
+        mobileNav.classList.toggle('open');
+        menuBtn.classList.toggle('active');
+      });
+    }
+    if (closeBtn && mobileNav) {
+      closeBtn.addEventListener('click', function () {
+        mobileNav.classList.remove('open');
+        menuBtn.classList.remove('active');
+      });
+    }
+  </script>
+</body>
+
+</html>

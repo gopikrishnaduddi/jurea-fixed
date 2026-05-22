@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jurea LLP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/styless.css">
+    <link rel="stylesheet" href="static/css/mobile.css">
+    <style>
+        .wrapper {
+            background-image: url('static/images/banner2.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 40px 0;
+        }
+
+        .inner-bodypart1 {
+            margin: 0;
+            background-image: url('static/images/bg-image.jpg');
+            /* replace file name */
+            background-size: cover;
+            /* image covers full screen */
+            background-repeat: no-repeat;
+            /* no tiling */
+            background-position: center;
+            /* centered nicely */
+            background-attachment: fixed;
+            /* smooth parallax effect */
+            color: #1a1a1a;
+
+        }
+
+        .services {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .service-card {
+            /* width: 120px; */
+            /* height: 120px; */
+            /* border: 1.5px solid #3f51b5; */
+            border-radius: 14px;
+            text-align: center;
+            /* cursor: pointer; */
+            position: relative;
+            transition: all 0.3s ease;
+            padding-top: 18px;
+        }
+
+        .service-card p {
+            margin-top: 10px;
+            font-weight: 600;
+            color: #000;
+        }
+
+        .icon {
+            width: 25px;
+            height: 30px;
+        }
+
+        .icon.active {
+            display: none;
+        }
+
+
+        /* .service-card:hover .icon.normal {
+  display: none;
+}
+
+.service-card:hover .icon.active {
+  display: inline-block;
+} */
+    </style>
+</head>
+
+<body>
+    <!-- <div class="container-fluid"> -->
+    <div class="inner-bodypart1">
+        <!-- NAVBAR -->
+        <nav>
+            <div class="logo">
+                <img src="static/images/logo.png" class="img-fluid" width="130">
+            </div>
+
+            <div class="nav-links">
+                <a href="#">Home </a>
+                <a href="about-us.html">About Us </a>
+                <a href="#">Services</a>
+                <a href="#">Pages </a>
+                <a href="blog.html">Blog </a>
+                <a href="Contact-us.html">Contact Us</a>
+            </div>
+
+            <div class="nav-right">
+                <button class="btn-primary nav-btn">
+                    Get Started
+                    <span class="arrow-circle">
+                        <span class="arrow-icon">↗</span>
+                    </span>
+                </button>
+            </div>
+
+            <!-- Hamburger (visible on mobile) -->
+            <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="left">
+                <div class="tag-start">All in-one Startup Partner</div>
+
+                <h1>Your Business - Fully Handled.</h1>
+
+                <div class="mini-services">
+                    <a href="legal-index.html" class="mini-card">
+                        <img src="static/images/Scales.png" alt="">
+                        <span>Legal</span>
+                    </a>
+
+                    <a href="lawyer.html" class="mini-card">
+                        <img src="static/images/Hornbill.png" alt="">
+                        <span>CA</span>
+                    </a>
+
+                    <a href="legalCS.html" class="mini-card">
+                        <img src="static/images/CS.png" alt="">
+                        <span>CS</span>
+                    </a>
+
+                    <a href="HR-index.html" class="mini-card">
+                        <img src="static/images/Human Resources.png" alt="">
+                        <span>HR</span>
+                    </a>
+
+                    <a href="website-index.html" class="mini-card">
+                        <img src="static/images/Internet.png" alt="">
+                        <span>Website</span>
+                    </a>
+
+                    <a href="Digital-index.html" class="mini-card">
+                        <img src="static/images/Network Care.png" alt="">
+                        <span>Digital</span>
+                    </a>
+                </div>
+
+                <p>
+                    From company setup and compliance to payroll, websites and digital growth –
+                    Jurea LLP is the single partner startups trust for end-to-end business services.
+                    Save time, reduce cost and stay compliant.
+                </p>
+                <section class="homebanner-btn">
+
+                    <button class="btn-primary">
+                        Explore Services
+                        <span class="arrow-circle">
+                            <span class="arrow-icon">↗</span>
+                        </span>
+                    </button>
+
+                    <button class="btn-outline">
+                        Watch How It Works
+                        <span class="arrow-circle">
+                            <span class="arrow-icon2">↗</span>
+                        </span>
+                    </button>
+                </section>
+
+
+
+            </div>
+
+            <!-- MIC IMAGE -->
+            <!-- <img src="static/images/sound-icons.png" class="mic-icon" alt="Mic Icon"> -->
+
+            <!-- BULB IMAGE -->
+            <!-- <img src="static/images/bulb.png" class="bulb-icon" alt="Bulb Icon"> -->
+
+            <img src="static/images/Ball.png" class="ball-3d" alt="3D Ball">
+
+            <!-- ROTATING ECOSYSTEM -->
+            <div class="ecosystem">
+                <div class="ecosystem-rotate">
+                    <img src="static/images/Group 33.png" class="ecosystem-img" alt="Ecosystem Graphic">
+                </div>
+
+                <div class="ecosystem-text">
+                    Jurea <br> Ecosystem
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+    <!-- SERVICE ROW -->
+    <div class="services-row">
+        <div class="service-item">
+            <img src="static/images/Business.png" class="img-fluid" alt="Business">
+            <p>Business Setup<br>& Compliance</p>
+        </div>
+
+        <div class="service-item">
+            <img src="static/images/Licensing.png" class="img-fluid" alt="Licensing">
+            <p>Licensing & Govt<br>Registrations</p>
+        </div>
+
+        <div class="service-item">
+            <img src="static/images/Taxation.png" class="img-fluid" alt="Taxation">
+            <p>Taxation &<br>Accounting</p>
+        </div>
+
+        <div class="service-item">
+            <img src="static/images/Legal.png" class="img-fluid" alt="Legal Advisory">
+            <p>Legal Advisory &<br>Litigation</p>
+        </div>
+
+        <div class="service-item">
+            <img src="static/images/HR & Recruitment.png" class="img-fluid" alt="HR & Recruitment">
+            <p>HR & Recruitment<br>Solutions</p>
+        </div>
+
+        <div class="service-item">
+            <img src="static/images/Digital & Business.png" class="img-fluid" alt="Digital & Business">
+            <p>Digital & Business<br>Growth</p>
+        </div>
+
+        <div class="service-item">
+            <img src="static/images/International Business.png" class="img-fluid" alt="International Business">
+            <p>International Business<br>& Compliance</p>
+        </div>
+    </div>
+
+    <section class="wrapper">
+        <div class="journey-title">
+            <h2>Why we're your one-stop solutions</h2>
+        </div>
+
+        <section class="why-solution">
+            <div class="container">
+
+                <div class="row align-items-center">
+                    <div class="col-md-7">
+
+                        <!-- <h2 class="section-title">Why we're your one-stop solution</h2> -->
+
+                        <ul class="why-list">
+                            <li>No more chasing different vendors. One contract, one dashboard, one expert team.</li>
+                            <li>All-in-one: Legal, finance, HR and growth services together.</li>
+                            <li>Single point of contact: Dedicated account manager for every client.</li>
+                            <li>Startup-friendly packages: Fixed pricing for early-stage businesses.</li>
+                            <li>Founder dashboard: Real-time compliance and filings overview.</li>
+                            <li>Trusted experts: Lawyers, CAs, CS, HR specialists & marketers in one team.</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-5 text-center">
+                        <img src="static/images/Bulb-img.png" class="img-fluid illustration img-fluid"
+                            alt="Dummy Illustration">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="Customer-support">
+            <button class="btn-primary">
+                Book Free Consultation
+                <span class="arrow-circle">
+                    <span class="arrow-icon">↗</span>
+                </span>
+            </button>
+
+            <button class="btn-outline">
+                See Pricing
+                <span class="arrow-circle">
+                    <span class="arrow-icon2">↗</span>
+                </span>
+            </button>
+
+        </section>
+
+        <section class="choose-global text-center">
+            <div class="container">
+                <h2 class="section-title">Why Choose Jurea Global?</h2>
+                <p class="section-sub">Because expanding beyond borders shouldn’t mean navigating chaos.</p>
+
+                <div class="choose-icons row justify-content-center">
+
+                    <div class="col-md-3 choose-box">
+                        <img src="static/images/Seamless Setup.png" class="img-fluid" alt="Seamless Setup">
+                        <p>Seamless Setup<br>Employer Consult</p>
+                    </div>
+
+                    <div class="col-md-3 choose-box">
+                        <img src="static/images/Global Banking.png" class="img-fluid" alt="Global Banking">
+                        <p>Global Banking<br>Assistance</p>
+                    </div>
+
+                    <div class="col-md-3 choose-box">
+                        <img src="static/images/Propertys.png" class="img-fluid" alt="Propertys">
+                        <p>Property<br>Office Purchase Abroad</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <div class="section-banner">
+            <h2>Your Global Services</h2>
+            <p>Because expanding beyond borders shouldn’t mean navigating choose.</p>
+        </div>
+
+
+
+        <!-- TOP SERVICE BOXES -->
+        <section class="services-section">
+            <div class="services-container">
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="static/images/Company.png" class="img-fluid" alt="">
+                    </div>
+                    <h4>Company Incorporation</h4>
+                    <a href="#" class="learn-link">Learn More ….</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="static/images/Bank.png" class="img-fluid" alt="">
+                    </div>
+                    <h4>Global Banking Assistance</h4>
+                    <a href="#" class="learn-link">Learn More ….</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="static/images/Key.png" class="img-fluid" alt="">
+                    </div>
+                    <h4>Esonatied Advisory</h4>
+                    <a href="#" class="learn-link">Learn More ….</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="static/images/flight.png" class="img-fluid" alt="">
+                    </div>
+                    <h4>Business Visa Assistance</h4>
+                    <a href="#" class="learn-link">Learn More ….</a>
+                </div>
+
+            </div>
+
+            <div class="button-center">
+                <button class="btn-primary advisor-btn">
+                    Talk to an Expansion Advisor
+                    <span class="arrow-circle">
+                        <span class="arrow-icon">↗</span>
+                    </span>
+                </button>
+            </div>
+        </section>
+
+        <div class="journey-title">
+            <h2>Your Global Journey - Simplified in 4 Steps</h2>
+        </div>
+
+
+
+        <!-- GLOBAL STEPS (replace your section with this) -->
+        <section class="global-steps">
+
+            <!-- STEP 1 -->
+            <div class="step-card" data-img="static/images/startglobal.jpg">
+                <div class="step-left">
+
+                    <!-- STEP NUMBER -->
+                    <div class="step-number">
+                        <img src="static/images/01-img.png" alt="01">
+                    </div>
+
+                    <div class="step-main">
+                        <h3 class="step-title">Start Global</h3>
+                        <button class="read-btn">Read More <span class="arrow">↗</span></button>
+                    </div>
+                </div>
+
+                <div class="step-center">Company + Bank</div>
+                <div class="divider">/</div>
+                <div class="step-right">Startup Founders</div>
+
+                <div class="hover-img" aria-hidden="true"></div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="step-card" data-img="static/images/expandglobal.jpg">
+                <div class="step-left">
+
+                    <div class="step-number">
+                        <img src="static/images/02-img.png" alt="02">
+                    </div>
+
+                    <div class="step-main">
+                        <h3 class="step-title">Expand Global</h3>
+                        <button class="read-btn">Read More <span class="arrow">↗</span></button>
+                    </div>
+                </div>
+
+                <div class="step-center">Company + Property - Visa</div>
+                <div class="divider">/</div>
+                <div class="step-right">Growing Businesses</div>
+
+                <div class="hover-img" aria-hidden="true"></div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="step-card" data-img="static/images/eliteglobal.jpg">
+                <div class="step-left">
+
+                    <div class="step-number">
+                        <img src="static/images/03-img.png" alt="03">
+                    </div>
+
+                    <div class="step-main">
+                        <h3 class="step-title">Elite Global</h3>
+                        <button class="read-btn">Read More <span class="arrow">↗</span></button>
+                    </div>
+                </div>
+
+                <div class="step-center">All 4 + Legal Advisory</div>
+                <div class="divider">/</div>
+                <div class="step-right">HNIs & Investors</div>
+
+                <div class="hover-img" aria-hidden="true"></div>
+            </div>
+
+        </section>
+
+
+
+
+
+
+        <section class="benefits-section">
+            <div class="container">
+                <h2 class="benefits-title">Benefits of&nbsp; Digital Marketing</h2>
+                <p class="benefits-subtitle">
+                    By investing in strategic SEO and digital marketing initiatives, businesses can unlock a myriad of
+                    benefits.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="benefits-split">
+
+            <div class="benefits-container">
+
+                <!-- LEFT MAIN IMAGE -->
+                <div class="big-banner">
+                    <img src="static/images/website-design.png" class="img-fluid" alt="Main Banner">
+                </div>
+
+                <!-- RIGHT SMALL BANNERS -->
+                <div class="small-banner">
+                    <img src="static/images/business-setup.png" class="img-fluid" alt="">
+                </div>
+
+                <div class="small-banner">
+                    <img src="static/images/licensing-gov.png" class="img-fluid" alt="">
+                </div>
+
+                <div class="small-banner">
+                    <img src="static/images/taxation-acc.png" class="img-fluid" alt="">
+                </div>
+
+                <div class="small-banner">
+                    <img src="static/images/legal-advisor.png" class="img-fluid" alt="">
+                </div>
+
+                <div class="small-banner">
+                    <img src="static/images/HR.png" class="img-fluid" alt="">
+                </div>
+
+                <div class="small-banner">
+                    <img src="static/images/inter-busniess.png" class="img-fluid" alt="">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="work-section">
+            <div class="work-content">
+                <h2>How we Work for Customers</h2>
+                <p>
+                    Find fault with a man who chooses to enjoy a pleasure that has no annoying or one
+                    avoids a pain that produces no resultant.
+                </p>
+            </div>
+
+            <div class="banner-wrapper">
+                <img src="static/images/customer.png" class="img-fluid" alt="customer-image">
+            </div>
+        </section>
+
+
+        <section class="news-section">
+            <h2 class="Explore-news">Explore our news & updates</h2>
+            <div class="news-header">
+
+
+                <div class="nav-buttons">
+                    <button class="nav-btn">&#8592;</button>
+                    <button class="nav-btn">&#8594;</button>
+                </div>
+            </div>
+
+            <div class="news-wrapper">
+
+                <!-- CARD 1 -->
+                <div class="news-card" data-bg="static/images/card1.jpg">
+
+                    <span class="tag">Small Business</span>
+
+                    <h3 class="title">Understanding Executive Coaching</h3>
+
+                    <div class="author">
+                        <img src="static/images/clientimg.png" alt="user">
+                        <div>
+                            <p class="name">Coreit</p>
+                            <a href="#" class="more-posts">More Posts</a>
+                        </div>
+                    </div>
+
+                    <div class="cards-footer">
+                        <a href="#" class="read-more">Read More</a>
+                        <span class="likes">♡ 0 Likes</span>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="news-card" data-bg="static/images/card2.jpg">
+
+                    <span class="tag">Marketing</span>
+
+                    <h3 class="title">How to Handle Employee With Works</h3>
+
+                    <div class="author">
+                        <img src="static/images/clientimg.png" alt="user">
+                        <div>
+                            <p class="name">Coreit</p>
+                            <a href="#" class="more-posts">More Posts</a>
+                        </div>
+                    </div>
+
+                    <div class="cards-footer">
+                        <a href="#" class="read-more">Read More</a>
+                        <span class="likes">♡ 0 Likes</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <section class="reviews-section">
+
+            <h2 class="section-title">What Our Client Say On Google Reviews</h2>
+            <p class="section-subtitle">
+                Don’t just take our word for it. Hear what our satisfied clients have to say about
+                their experience partnering with SEOC
+            </p>
+
+            <div class="reviews-container">
+
+                <!-- Review Banner 1 -->
+                <div class="review-banner">
+                    <img src="static/images/client1.png" alt="Customer Review 1">
+                </div>
+
+                <!-- Review Banner 2 -->
+                <div class="review-banner">
+                    <img src="static/images/client2.png" alt="Customer Review 2">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact-section">
+            <h2 class="section-title">Get In Touch With Us Today</h2>
+            <p class="section-subtitle">
+                We're here to help! If you have any questions or would like to discuss how
+                our SEO and digital marketing services can benefit your business,
+            </p>
+
+            <div class="contact-wrapper">
+
+                <!-- LEFT CARD -->
+                <div class="contact-info-card">
+                    <h3>Contact Info</h3>
+                    <p class="info-text-contact">
+                        We're here to help! If you have any questions or would like to discuss how
+                        our SEO and digital marketing services can benefit your business,
+                    </p>
+                    <div class="solid-line"></div>
+
+                    <div class="info-item">
+                        <div class="info-icon-loc">
+                            <img src="static/images/location.png" class="img-fluid" alt="Location Icon">
+                        </div>
+                        <div class="icon-text">
+                            <h4>Our Location</h4>
+                            <p>2708 Technology Forest Pl Suite 125 –G, The Woodlands, TX 773</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <img src="static/images/phone.png" class="img-fluid" alt="Phone Icon">
+                        </div>
+                        <div class="icon-text">
+                            <h4>Phone Number</h4>
+                            <p>123-456-7890</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <img src="static/images/gmail.png" class="img-fluid" alt="Email Icon">
+                        </div>
+                        <div class="icon-text">
+                            <h4>Email Address</h4>
+                            <p>infosec@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- RIGHT CARD -->
+                <div class="contact-form-card">
+                    <h3>Get In Touch</h3>
+                    <p class="info-text">
+                        We're here to help! If you have any questions or would like to discuss how
+                        our SEO and digital marketing services can benefit your business,
+                    </p>
+
+                    <form>
+                        <div class="two-col">
+                            <input type="text" placeholder="First Name">
+                            <input type="text" placeholder="Last Name">
+                        </div>
+
+                        <div class="two-col">
+                            <input type="email" placeholder="Email Address">
+                            <input type="text" placeholder="Phone Number">
+                        </div>
+
+                        <select>
+                            <option>Bangladesh</option>
+                        </select>
+
+                        <textarea placeholder="Your Message"></textarea>
+
+                        <button type="submit" class="submit-btn">
+                            Free Consultation <span class="arrow">↗</span>
+                        </button>
+
+                        <!-- <button class="read-btn">Free Consultation<span class="arrow">↗</span></button> -->
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="business-banner">
+            <div class="banner-content">
+                <h2>Ready to Take Your Business<br>The Next Level</h2>
+
+                <p>
+                    Effective SEO strategies not only elevate a website’s visibility but also drive
+                    targeted traffic, enhance user experience
+                </p>
+
+                <button type="submit" class="cta-btn">
+                    Free Consultation
+                    <span class="arrow-circle">
+                        <span class="arrow-icon">↗</span>
+                    </span>
+                </button>
+
+            </div>
+
+            <!-- Corner Images -->
+            <img src="static/images/bg2-curve.png" class="corner-img left-corner" alt="">
+            <img src="static/images/bg-curve.png" class="corner-img right-corner" alt="">
+        </section>
+
+        <footer class="jurea-footer">
+
+            <div class="footer-container">
+
+                <!-- 1. BRAND COLUMN -->
+                <div class="footer-col brand-col">
+                    <img src="static/images/logo.png" class="footer-logo" alt="Jurea LLP">
+
+                    <p class="brand-text">
+                        By optimizing content, leveraging relevant keywords, and adhering to
+                        best practices, businesses can secure prominent position .
+                    </p>
+                    <div class="social-icons">
+                        <a href="" class="icon-circle"><img src="static/images/facebook.png" /></a>
+                        <a href="" class="icon-circle"><img src="static/images/twitter.png" /></a>
+                        <a href="" class="icon-circle"><img src="static/images/instagram.png" /></a>
+                        <a href="" class="icon-circle"><img src="static/images/linkedin.png" /></a>
+                    </div>
+
+                    <!-- <div class="footer-social">
+                <a href="#"><img src="static/images/facebook.png" class="img-fluid"></a>
+                <a href="#"><img src="static/images/twitter.png" class="img-fluid"></a>
+                <a href="#"><img src="static/images/instagram.png" class="img-fluid"></a>
+                <a href="#"><img src="static/images/linkedin.png" class="img-fluid"></a>
+            </div> -->
+                </div>
+
+                <!-- 2. LINKS COLUMN -->
+                <div class="footer-col">
+                    <h3>About Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="">Case Studies</a></li>
+                        <li><a href="">Pricing Plans</a></li>
+                        <li><a href="">Testimonials</a></li>
+                        <li><a href="">Contact Us</a></li>
+                        <li><a href="">Faq</a></li>
+                    </ul>
+                </div>
+
+                <!-- 3. CONTACT COLUMN -->
+                <div class="footer-col">
+                    <h3>Get in touch</h3>
+                    <ul class="footer-contact">
+                        <li><img src="static/images/footer-loc.png" class="img-fluid"> 8708 Technology Forest Pl Suite
+                            125 -G, The Woodlands, TX 773</li>
+                        <li><img src="static/images/footer-mail.png" class="img-fluid"> Infoseoc@gmail.com</li>
+                        <li><img src="static/images/footer-phone.png" class="img-fluid"> 123-456-7890</li>
+                        <li><img src="static/images/footer-web.png" class="img-fluid"> getseocinfo.com</li>
+                    </ul>
+                </div>
+
+                <!-- 4. SUBSCRIBE COLUMN -->
+                <div class="footer-col subscribe-col">
+                    <h3>Subscribe Now</h3>
+
+                    <div class="subscribe-box">
+                        <input type="email" placeholder="Email Address">
+                        <button class="subscribe-btn">
+                            Subscribe
+                            <span class="btn-circle">
+                                <span class="arrow-icon">↗</span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOTTOM LINE -->
+            <div class="footer-bottom">
+                <p>© 2025 Jurea LLP, All Rights Reserved.</p>
+
+                <div class="bottom-links">
+                    <a href="">Terms & Conditions</a>
+                    <a href="">Privacy Policy</a>
+                </div>
+            </div>
+
+        </footer>
+
+
+    </section>
+
+
+    <!-- </div> -->
+</body>
+<!-- simple script to set each card image from data-img attribute (optional) -->
+<script>
+    document.querySelectorAll('.step-card').forEach(card => {
+        const imgBox = card.querySelector('.hover-img');
+        const src = card.dataset.img;
+        if (src && imgBox) imgBox.style.backgroundImage = 'url(' + src + ')';
+    });
+
+
+
+    document.querySelectorAll('.service-card').forEach(card => {
+        card.addEventListener('click', () => {
+            const page = card.getAttribute('data-page');
+            if (page) {
+                window.location.href = page;
+            }
+        });
+    });
+
+</script>
+<script src="js/main.js"></script>
+
+</html>

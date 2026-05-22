@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jurea_LLP</title>
+  <link rel="stylesheet" href="static/css/lawyer-style.css" />
+  <link rel="stylesheet" href="static/css/mobile.css">
+</head>
+
+<body>
+  <!-- ===== HEADER + HERO SECTION (HTML) ===== -->
+  <header class="site-header">
+    <!-- Top bar -->
+    <div class="topbar">
+      <div class="container topbar-row">
+        <div class="topbar-left">
+          <a class="topbar-item" href="mailto:info@domainname.com">
+            <img src="static/lawyer-images/mail-logo.png" alt="mail" />
+            <span>info@domainname.com</span>
+          </a>
+          <a class="topbar-item" href="tel:+123465789">
+            <img src="static/lawyer-images/phone-logo.png" alt="phone" />
+            <span>+123 465 789</span>
+          </a>
+        </div>
+
+        <div class="topbar-right">
+          <a class="social" href="#"><img src="static/lawyer-images/insta-logo.png"
+              alt="Instagram" /><span>Instagram</span></a>
+          <span class="sep">|</span>
+          <a class="social" href="#"><img src="static/lawyer-images/facebook-logo.png"
+              alt="Facebook" /><span>Facebook</span></a>
+          <span class="sep">|</span>
+          <a class="social" href="#"><img src="static/lawyer-images/drible-logo.png"
+              alt="Dribbble" /><span>Dribbble</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main nav -->
+    <div class="navwrap">
+      <div class="container navrow">
+        <a class="brand" href="index.html">
+          <img src="static/lawyer-images/jurea-header.png" alt="Jurea LLP" />
+        </a>
+
+        <nav class="navlinks">
+          <a class="active" href="index.html">Home</a>
+          <a href="about-us.html">About Us</a>
+          <a href="#">Services</a>
+          <a href="blog.html">Blog</a>
+          <a href="Contact-us.html">Contact Us</a>
+        </nav>
+
+        <a class="cta" href="#">
+          <span>Get Started</span>
+          <span class="cta-icon">→</span>
+        </a>
+
+        <!-- Mobile Hamburger Menu -->
+        <button class="mobile-menu-btn" type="button" aria-label="Toggle menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <nav class="mobile-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="about-us.html">About Us</a>
+      <a href="#">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="Contact-us.html">Contact Us</a>
+      <a class="mobile-cta" href="#">Get Started</a>
+    </nav>
+  </header>
+
+  <script>
+    // Mobile menu toggle
+    document.querySelector('.mobile-menu-btn').addEventListener('click', function () {
+      this.classList.toggle('active');
+      document.querySelector('.mobile-nav').classList.toggle('open');
+    });
+  </script>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-grid">
+      <!-- LEFT CONTENT -->
+      <div class="hero-left">
+        <div class="hero-kicker">
+          India`s 1st 24/7 Lawyer Platform
+          <span class="kicker-line"></span>
+        </div>
+
+        <h1 class="hero-title">
+          Online Lawyer<br />
+          Consultation
+        </h1>
+
+        <ul class="hero-points">
+          <li>Get personalized guidance from verified senior lawyers anytime, 24/7</li>
+          <li>Confidential, secure consultations your peace of mind, guaranteed</li>
+        </ul>
+
+        <a class="hero-pill" href="#">500 lawyers are available</a>
+      </div>
+
+      <!-- RIGHT FORM CARD -->
+      <div class="hero-card">
+        <h3 class="card-title">Get Expert Legal Consultation</h3>
+
+        <form class="card-form">
+          <div class="field">
+            <input type="email" placeholder="Email" />
+          </div>
+
+          <div class="field">
+            <input type="tel" placeholder="Mobile Number" />
+          </div>
+
+          <div class="field">
+            <input type="text" placeholder="City/Pincode" />
+          </div>
+
+          <div class="field">
+            <select>
+              <option selected disabled>Language</option>
+              <option>English</option>
+              <option>Tamil</option>
+              <option>Hindi</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <select>
+              <option selected disabled>Problem Type</option>
+              <option>Family</option>
+              <option>Property</option>
+              <option>Criminal</option>
+            </select>
+          </div>
+
+          <div class="wa-row">
+            <span>Get easy updates through</span>
+            <img class="wa-ico" src="static/lawyer-images/logos_whatsapp.png" alt="WhatsApp" />
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <button type="button" class="btn-primary">Book An Appointment Now</button>
+
+          <div class="price-strip">
+            <span class="old">₹799</span>
+            <span class="new">₹399</span>
+            <span class="txt">for a 30-minute Lawyer Consultation</span>
+          </div>
+
+          <div class="card-foot">
+            <span class="foot-icon">⚖️</span>
+            <span>Experienced lawyers for all legal matters</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUR LEGAL EXPERTISE + CONSULTANTS (HTML) ===== -->
+  <section class="expertise">
+    <div class="exp-wrap">
+
+      <!-- Title 1 -->
+      <h2 class="exp-title">Our Legal Expertise</h2>
+      <div class="exp-underline"></div>
+
+      <!-- Icons row -->
+      <div class="exp-row">
+        <button class="exp-arrow left" type="button" aria-label="Previous">
+          <span class="chev">‹</span>
+        </button>
+
+        <div class="exp-items">
+          <div class="exp-item">
+            <div class="exp-icon">
+              <img src="static/lawyer-images/legal.png" alt="Legal Notices" />
+            </div>
+            <p class="exp-label">LEGAL NOTICES</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-icon">
+              <img src="static/lawyer-images/Lawyer.png" alt="Company Lawyer" />
+            </div>
+            <p class="exp-label">COMPANY LAWYER</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-icon">
+              <img src="static/lawyer-images/property.png" alt="Property Lawyer" />
+            </div>
+            <p class="exp-label">PROPERTY LAWYER</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-icon">
+              <img src="static/lawyer-images/civil.png" alt="Civil Lawyer" />
+            </div>
+            <p class="exp-label">CIVIL LAWYER</p>
+          </div>
+        </div>
+
+        <button class="exp-arrow right" type="button" aria-label="Next">
+          <span class="chev">›</span>
+        </button>
+      </div>
+
+      <!-- Title 2 -->
+      <h2 class="exp-title2">Scholarly Work by Our Panel of Consultants</h2>
+      <div class="exp-underline2"></div>
+
+      <!-- Consultants -->
+      <div class="consultants">
+        <article class="cons-card">
+          <div class="cons-img">
+            <img src="static/lawyer-images/anakha.png" alt="SJ Anakha" />
+          </div>
+          <h3 class="cons-name">SJ Anakha</h3>
+          <p class="cons-exp">6 years of experience</p>
+          <div class="cons-desc">
+            <p>• Specialises in tax planning and filing.</p>
+            <p>• File accurately and on time with expert advice.</p>
+          </div>
+        </article>
+
+        <article class="cons-card">
+          <div class="cons-img">
+            <img src="static/lawyer-images/kavitha.png" alt="Kavitha Natesan" />
+          </div>
+          <h3 class="cons-name">Kavitha Natesan</h3>
+          <p class="cons-exp">5 years of experience</p>
+          <div class="cons-desc">
+            <p>Specialises in cheque bounce<br />cases and GST consulting.</p>
+          </div>
+        </article>
+
+        <article class="cons-card">
+          <div class="cons-img">
+            <img src="static/lawyer-images/srijita.png" alt="Srijita" />
+          </div>
+          <h3 class="cons-name">Srijita</h3>
+          <p class="cons-exp">5 years of experience</p>
+          <div class="cons-desc">
+            <p>Expert in accident claims,<br />employment issues, and<br />consumer complaints.</p>
+          </div>
+        </article>
+
+        <article class="cons-card">
+          <div class="cons-img">
+            <img src="static/lawyer-images/kanisha.png" alt="Kanisha" />
+          </div>
+          <h3 class="cons-name">Kanisha</h3>
+          <p class="cons-exp">3 years of experience</p>
+          <div class="cons-desc">
+            <p>Specialises in property<br />succession, registration, and<br />verification.</p>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ONLINE LAWYER CONSULTATION + STATS (HTML) ===== -->
+  <section class="olc">
+    <div class="olc-hero">
+      <!-- right curve image -->
+      <img class="olc-curve" src="static/lawyer-images/laywer-curve.png" alt="" />
+
+      <div class="olc-content">
+        <h2 class="olc-title">Online Lawyer Consultation</h2>
+
+        <p class="olc-text">
+          Getting reliable legal help is now easier and more accessible with online consultation services. Whether
+          you’re
+          dealing with property disputes, corporate law, family law, or criminal matters, our platform enables you to
+          connect
+          with experienced lawyers via video or phone calls. With Vakilsearch, you can choose from legal experts
+          specializing
+          in various fields, including cybercrime, intellectual property, domestic violence, and more, to receive
+          personalized,
+          professional advice tailored to your specific needs—all from the comfort of your home. Our online consultation
+          service
+          allows you to schedule sessions at your convenience, simplifying the process of obtaining timely legal
+          assistance
+          without the need for in-person meetings.
+        </p>
+
+        <p class="olc-text">
+          Vakilsearch is committed to empowering you to address legal challenges with confidence. By connecting you
+          directly with
+          skilled legal professionals, we ensure your concerns are addressed promptly and accurately. Take charge of
+          your legal needs
+          with our efficient, user-friendly online lawyer consultation service at Vakilsearch.
+        </p>
+      </div>
+    </div>
+
+    <!-- STATS BAR -->
+    <div class="olc-stats">
+      <div class="stats-wrap">
+        <div class="stat">
+          <div class="stat-num">72%</div>
+          <div class="stat-sub">
+            <div>CHARGES</div>
+            <div>DROPPED</div>
+          </div>
+        </div>
+
+        <div class="vline"></div>
+
+        <div class="stat">
+          <div class="stat-num">87%</div>
+          <div class="stat-sub">
+            <div>CASES</div>
+            <div>WON</div>
+          </div>
+        </div>
+
+        <div class="vline"></div>
+
+        <div class="stat">
+          <div class="stat-num">36%</div>
+          <div class="stat-sub">
+            <div>CASES</div>
+            <div>DISMISSED</div>
+          </div>
+        </div>
+
+        <div class="vline"></div>
+
+        <div class="stat">
+          <div class="stat-num">24%</div>
+          <div class="stat-sub">
+            <div>COUNTER</div>
+            <div>SUITSFILED</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== RECENT CASE STUDIES + CTA STRIP (HTML) ===== -->
+  <section class="case-studies">
+    <div class="cs-top">
+      <h2 class="cs-title">Recent Case Studies</h2>
+      <div class="cs-underline"></div>
+
+      <p class="cs-sub">
+        Our commitment and dedication to continually move forward enables us to improve our<br />
+        representation and provide you with a service you can’t find anywhere else.
+      </p>
+    </div>
+
+    <!-- 4 static/lawyer-images GRID -->
+    <div class="cs-grid">
+      <div class="cs-img"><img src="static/lawyer-images/group-court.png" alt="" /></div>
+      <div class="cs-img"><img src="static/lawyer-images/court-case.png" alt="" /></div>
+      <div class="cs-img"><img src="static/lawyer-images/person-book.png" alt="" /></div>
+      <div class="cs-img"><img src="static/lawyer-images/lady-stand.png" alt="" /></div>
+    </div>
+
+    <!-- CTA STRIP -->
+    <div class="cs-cta">
+      <div class="cs-cta-wrap">
+        <div class="cs-cta-left">
+          <h3 class="cs-cta-title">Get a Free Consultation From Our Team Now!</h3>
+          <p class="cs-cta-text">
+            If you have questions for our experts, just leave a request or contact us by contact phone.
+          </p>
+        </div>
+
+        <a class="cs-btn" href="#">GET IN TOUCH</a>
+      </div>
+    </div>
+  </section>
+  <!-- ===== WHAT ARE LAWYER SERVICES (HTML) ===== -->
+  <section class="law-services">
+    <!-- decorative shapes -->
+    <img class="ls-left-curve" src="static/lawyer-images/left-curve.png" alt="" />
+    <img class="ls-q" src="static/lawyer-images/center-Q.png" alt="" />
+
+    <div class="ls-wrap">
+      <h2 class="ls-title">What are Lawyer Services?</h2>
+      <div class="ls-underline"></div>
+
+      <p class="ls-intro">
+        Our Online lawyer consultation services offer a range of legal consultation services that cater to different
+        needs.
+        For instance, if you're dealing with issues related to a Business Contract, Power Of Attorney, or Website
+        Development,
+        you can find top lawyers with relevant legal expertise.
+      </p>
+
+      <div class="ls-list">
+        <p>• Legal Consultation: Get expert legal advice tailored to your situation. Our lawyers analyze your case and
+          guide you toward the best course of action</p>
+
+        <p>• Drafting and Reviewing Legal Documents: Ensure the legality and enforceability of your documents. Our
+          lawyers specialise in drafting and reviewing contracts, agreements, wills, and other legal instruments to
+          protect your interests. The service also covers specific legal questions involving Succession Certificate,
+          anticipatory bail, and the drafting of a Non-Disclosure Agreement. You can explore lawyer profiles to choose
+          the best fit for your needs and get personalized advice tailored to your situation.</p>
+
+        <p>• Litigation and Representation: Our lawyers represent clients in civil and criminal cases, ensuring strong
+          legal advocacy and presenting compelling arguments..</p>
+
+        <p>• Legal Research: Benefit from thorough legal research to strengthen your case. Our lawyers analyse case law,
+          statutes, and regulations relevant to your situation, providing a solid foundation for legal arguments. In
+          addition to general legal advice, you can consult our legal advisors for specialised topics like copyright
+          issues or cyber crime concerns. By using our online platforms, you can effectively manage your legal rights
+          and obligations, ensuring you receive accurate and timely assistance without the need to visit a lawyer’s
+          office physically.</p>
+
+        <p>• Corporate and Business Law Services: Navigate the complexities of business law with confidence. From
+          business formation to contract negotiations and compliance, our lawyers offer strategic advice to support your
+          business goals.</p>
+
+        <p>• Family Law Services: Address family-related legal matters with sensitivity. Our family law specialists
+          assist with divorce, child custody, adoption, and other issues, guiding you through the legal processes.</p>
+
+        <p>• Estate Planning and Probate: Plan for the future with our estate planning services. Our Property lawyers
+          help you create wills, trusts, and navigate probate proceedings to ensure the seamless distribution of assets.
+        </p>
+
+        <p>• Real Estate Services: Simplify real estate transactions and resolve disputes. Our experts provide legal
+          assistance in property purchases, sales, leasing agreements, and other real estate matters.</p>
+
+        <p>• Criminal Defence: Defend your rights with our criminal defence lawyers. We advocate for individuals facing
+          criminal charges, working to secure the best possible outcome in legal proceedings.</p>
+
+        <p>• Immigration Services: Navigate the complexities of immigration law. Our immigration lawyers assist with
+          visa applications, green card processes, and deportation defence.</p>
+
+        <p>• Labour and Employment Law Services: Ensure fair and legal workplace practices. Our lawyers provide guidance
+          on employment contracts, workplace disputes, and compliance with labour laws.</p>
+      </div>
+    </div>
+  </section>
+  <!-- ===== HOW ONLINE ATTORNEY CONSULTATIONS WORK + BENEFITS (HTML) ===== -->
+  <section class="how-benefits">
+    <!-- TOP: image left + content right -->
+    <div class="hb-top">
+      <div class="hb-left">
+        <div class="hb-bg"></div>
+        <img class="hb-img" src="static/lawyer-images/lady-holder.jpg" alt="Lady Justice" />
+      </div>
+
+      <div class="hb-right">
+        <h2 class="hb-title">How Online Attorney Consultations<br />work</h2>
+
+        <p class="hb-para">
+          Jurea LLP makes it easy to connect with expert lawyers online through a quick and secure process. Follow these
+          easy
+          steps to book your slot for online attorney consultation with Jurea LLP and get tailor made legal advice for
+          online
+          consultation from verified lawyers in just a few minutes.
+        </p>
+
+        <ul class="hb-steps">
+          <li>Step 1: Visit our website for legal support at https://JureaLLP.com/talk-to-a-lawyer</li>
+          <li>Step 2: Enter your email ID, phone number, and Pincode.</li>
+          <li>Step 3: Choose your preferred language</li>
+          <li>Step 4: Select from property issues, family matters, business disputes, and more.</li>
+          <li>Step 5: Click on “Consult Now”</li>
+          <li>Step 6: Enter the OTP sent to your mobile</li>
+          <li>Step 7: Pick your preferred slot and make the payment.</li>
+          <li>Step 8: Our lawyers will contact you through your chosen mode of communication, either video or audio
+            call, at your selected time.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- BOTTOM: benefits -->
+    <div class="hb-bottom">
+      <h2 class="hb-title2">Benefits of Online Attorney Consultation</h2>
+      <p class="hb-sub">
+        Stay current with latest thinking on the industries and business topics you<br />
+        care about most. Download the new app.
+      </p>
+
+      <div class="hb-cards">
+        <div class="hb-card">
+          <h3>Trusted Legal Advice</h3>
+          <p>
+            Jurea LLP has a team of verified lawyers who have in-depth legal expertise. They break down complex laws,
+            evaluate your case, and help you choose the best course of action with clarity and confidence.
+          </p>
+        </div>
+
+        <div class="hb-card">
+          <h3>Advocacy and Representation</h3>
+          <p>
+            Our lawyers provide the best legal services online protecting your rights, drafting legal documents, and
+            supporting you through legal procedures when needed.
+          </p>
+        </div>
+
+        <div class="hb-card">
+          <h3>Risk Reduction and Cost Savings</h3>
+          <p>
+            Avoid costly legal mistakes with the help of our legal experts. With timely advice minimise risks and can
+            save you both time and money.
+          </p>
+        </div>
+
+        <div class="hb-card">
+          <h3>Access to Resources and Networks</h3>
+          <p>
+            You benefit from a broader legal ecosystem access to legal document support, consultants, and specialists,
+            all coordinated through Jurea LLP
+          </p>
+        </div>
+      </div>
+
+      <a class="hb-btn" href="#">Read More</a>
+    </div>
+  </section>
+  <!-- ===== WHY CHOOSE JUREA (HTML) ===== -->
+  <section class="choose-jurea">
+    <div class="cj-bg"></div>
+    <div class="cj-overlay"></div>
+
+    <div class="cj-wrap">
+      <h2 class="cj-title">Why Choose Jurea LLP for Legal Consultation Online?</h2>
+
+      <p class="cj-sub">
+        Jurea LLP is the country’s leading legal platform, known for delivering expert legal consultation with speed,
+        affordability, and professionalism. With 100,000+ cases resolved and a network of verified lawyers, Jurea LLP
+        stands out as the go-to destination for all legal advice online right from property disputes to business
+        matters.
+      </p>
+
+      <p class="cj-note">Here’s why Jurea LLP is the smart choice for online legal consultation:</p>
+
+      <div class="cj-cards">
+        <div class="cj-card">
+          <h3>Verified Lawyers &amp; Qualified Legal Advisors</h3>
+          <p>Get guidance from thoroughly vetted, licensed professionals with deep legal knowledge</p>
+        </div>
+
+        <div class="cj-card">
+          <h3>Affordable Consultation Fees</h3>
+          <p>Legal help doesn’t have to be costly, our pricing is transparent and budget-friendly</p>
+        </div>
+
+        <div class="cj-card">
+          <h3>Secure Online Advice</h3>
+          <p>Your information stays private with end-to-end encryption and secure digital processes</p>
+        </div>
+
+        <div class="cj-card">
+          <h3>Legal Help at your convenience</h3>
+          <p>Connect quickly with professional attorneys when you need them most</p>
+        </div>
+
+        <div class="cj-card">
+          <h3>Seamless Legal Experience</h3>
+          <p>From consultation to legal document support, we make the process simple and stress-free</p>
+        </div>
+
+        <div class="cj-card">
+          <h3>Convenient Legal Platform</h3>
+          <p>Get expert legal consultation from anywhere, on your schedule.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== FAQ (NEW) - HTML ===== -->
+  <section class="faq-new">
+    <div class="faq-new__container">
+      <h2 class="faq-new__title">FAQ on Online Legal Consultation</h2>
+
+      <div class="faq-new__grid">
+        <!-- LEFT ILLUSTRATION -->
+        <div class="faq-new__art" aria-hidden="true">
+          <img src="static/lawyer-images/hamber.png" alt="" />
+        </div>
+
+        <!-- RIGHT ACCORDION -->
+        <div class="faq-new__acc">
+          <details class="faq-new__item" open>
+            <summary class="faq-new__q">
+              <span>What is online lawyer consultation?</span>
+              <span class="faq-new__chev"></span>
+            </summary>
+            <div class="faq-new__a">
+              Online lawyer consultation lets you speak with a lawyer via call/video/chat to get legal guidance without
+              visiting in person.
+            </div>
+          </details>
+
+          <details class="faq-new__item">
+            <summary class="faq-new__q">
+              <span>Do I need to visit the lawyer in person for consultation?</span>
+              <span class="faq-new__chev"></span>
+            </summary>
+            <div class="faq-new__a">
+              Not always. Most consultations can be handled online. Only certain cases may require an in-person visit.
+            </div>
+          </details>
+
+          <details class="faq-new__item">
+            <summary class="faq-new__q">
+              <span>Are vakilsearch lawyers qualified?</span>
+              <span class="faq-new__chev"></span>
+            </summary>
+            <div class="faq-new__a">
+              Yes, lawyers are typically verified and licensed. You can review profiles and experience before booking.
+            </div>
+          </details>
+
+          <details class="faq-new__item">
+            <summary class="faq-new__q">
+              <span>Can I get help with property law issues through an online consultation?</span>
+              <span class="faq-new__chev"></span>
+            </summary>
+            <div class="faq-new__a">
+              Yes. Property documentation review, disputes, registration guidance, and legal opinions can be handled
+              online.
+            </div>
+          </details>
+
+          <details class="faq-new__item">
+            <summary class="faq-new__q">
+              <span>How are fees structured for online lawyer consultations?</span>
+              <span class="faq-new__chev"></span>
+            </summary>
+            <div class="faq-new__a">
+              Fees are usually fixed per session or per duration, and sometimes offered as packages depending on scope.
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <!-- Decorative shapes -->
+    <img class="f-shape f-shape--t1" src="static/lawyer-images/triangle1.png" alt="">
+    <img class="f-shape f-shape--t2" src="static/lawyer-images/triangle2.png" alt="">
+    <img class="f-shape f-shape--t3" src="static/lawyer-images/triangle1.png" alt="">
+    <img class="f-shape f-shape--t4" src="static/lawyer-images/triangle2.png" alt="">
+
+    <div class="footer-wrap">
+
+      <!-- Top row: logo box + socials -->
+      <div class="footer-top">
+        <div class="footer-logoBox">
+          <img src="static/lawyer-images/footer-logo.png" alt="Jurea LLP">
+        </div>
+
+        <div class="footer-social">
+          <span class="footer-social__label">Follow our socials</span>
+          <a class="footer-social__icon" href="#" aria-label="Facebook">
+            <img src="static/lawyer-images/facebook.png" alt="">
+          </a>
+          <a class="footer-social__icon" href="#" aria-label="Website">
+            <img src="static/lawyer-images/web.png" alt="">
+          </a>
+          <a class="footer-social__icon" href="#" aria-label="Instagram">
+            <img src="static/lawyer-images/insta.png" alt="">
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <!-- Columns -->
+      <div class="footer-grid">
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us – One</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-col">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-list">
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Condition</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-list">
+            <li><a href="#">Talent Acquisition</a></li>
+            <li><a href="#">Workforce Planning</a></li>
+            <li><a href="#">Employee training</a></li>
+            <li><a href="#">HR compliance</a></li>
+          </ul>
+        </div>
+
+        <!-- Get in Touch -->
+        <div class="footer-col">
+          <h4 class="footer-title">Get In Touch</h4>
+
+          <div class="footer-contact">
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/lawyer-images/footer-phone.png" alt="">
+              </span>
+              <span class="footer-contact__text">+91 123 465 789</span>
+            </div>
+
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/lawyer-images/footer-mail.png" alt="">
+              </span>
+              <span class="footer-contact__text">info@domainname.com</span>
+            </div>
+
+            <div class="footer-contact__row">
+              <span class="footer-contact__icon">
+                <img src="static/lawyer-images/footer-map.png" alt="">
+              </span>
+              <span class="footer-contact__text">
+                4140 Parker Rd. Allentown, New Mexico 31134
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subscribe -->
+        <div class="footer-col footer-col--subscribe">
+          <h4 class="footer-title">Subscribe</h4>
+          <p class="footer-subtext">
+            Stay updated with the latest HR trends<br>
+            expert tips insights your inbox.
+          </p>
+
+          <form class="footer-form" action="#" method="post">
+            <input class="footer-input" type="email" placeholder="Your email" required>
+            <button class="footer-btn" type="submit" aria-label="Submit email">
+              <img src="static/lawyer-images/footer-arrow.png" alt="">
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-divider footer-divider--bottom"></div>
+
+      <div class="footer-copy">
+        Copyright © 2025 All Rights Reserved.
+      </div>
+
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
